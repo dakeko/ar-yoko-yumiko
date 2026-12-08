@@ -2,3 +2,5 @@
 assets/videos/yumiko.mp4
 # ターゲット画像の元の名刺データ（2026-12-08）。パソコンにだけ置く
 assets/yumiko_new.png
+# 作り直した動画の元（約12MB）はパソコンにだけ残す（2026-12-08）
+assets/videos/yumiko_v2.mp4
